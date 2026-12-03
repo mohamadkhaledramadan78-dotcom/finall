@@ -6,7 +6,7 @@ fetch('https://countries.dev/countries')
     json.forEach(counteris => {
 
         let btn=document.createElement("button");
-        btn.innerHTML=counteris.name.common;
+        btn.innerHTML=counteris.name;
         document.body.appendChild(btn);
 
         let img=document.createElement("img");
