@@ -6,7 +6,7 @@ fetch('https://countries.dev/countries')
     json.forEach(counteris => {
 
         let btn=document.createElement("button");
-        btn.innerHTML=counteris.name;
+        btn.innerHTML=counteris.name.common;
         document.body.appendChild(btn);
 
         let img=document.createElement("img");
@@ -18,11 +18,7 @@ fetch('https://countries.dev/countries')
         document.body.appendChild(btn1);
 
 
-       const express =require("express");
-       const app=express();
-       app.use(express.static(__dirname));
-       app.listen(process.env.PORT ||3000);       
-        
+       
     });
 
   })
