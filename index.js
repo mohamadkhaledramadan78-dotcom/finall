@@ -18,7 +18,10 @@ fetch('https://countries.dev/countries')
         document.body.appendChild(btn1);
 
 
-        
+       const express =require("express");
+       const app=express();
+       app.use(express.static(__dirname));
+       app.listen(process.env.PORT ||3000);       
         
     });
 
